@@ -1,5 +1,9 @@
 # Perspectives on Efficiency in Transportation
 
+## Contribution
+
+This paper clarifies how engineers, economists, managers, and planners define and measure transportation efficiency. Using the Twin Cities ramp-metering shutdown as a common example, it compares mobility, consumer surplus, accessibility, and productivity measures and argues that evaluation should also account for equity and travelers' own perspectives.
+
 ## Bibliographic Information
 
 - Row ID: `paper-2003-02`
